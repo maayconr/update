@@ -10,12 +10,15 @@ Data/InGameShopScript/512.2011.006/IBSProduct.txt 35b3c9d7 17269
 Data/Local/Mix.bmd f68ed68f 66968
 Data/Local/Eng/BuffEffect_eng.bmd e301e629 24972
 Data/Local/Eng/itemtooltiptext_eng.bmd 8fbab3a6 133124
+Data/Local/Eng/movereq_eng.bmd 458dfa4f 2440
 Data/Local/Eng/text_eng.bmd 697cee26 136464
 Data/Local/Por/BuffEffect_por.bmd e301e629 24972
 Data/Local/Por/itemtooltiptext_por.bmd 8fbab3a6 133124
+Data/Local/Por/movereq_por.bmd 458dfa4f 2440
 Data/Local/Por/text_por.bmd 697cee26 136464
 Data/Local/Spn/BuffEffect_spn.bmd e301e629 24972
 Data/Local/Spn/itemtooltiptext_spn.bmd 8fbab3a6 133124
+Data/Local/Spn/movereq_spn.bmd 458dfa4f 2440
 Data/Local/Spn/text_spn.bmd 697cee26 136464
 Data/Player/Player.bmd 7d56fceb 3324834
 dmosys/dmoprotect.exe 854c26e6 4376912
