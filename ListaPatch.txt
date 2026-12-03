@@ -4,9 +4,9 @@ Main.exe 0561d3f9 7544672
 Main.ico f920f014 156211
 Mu.Info c823a857 1037724
 Data/Mix.bmd f68ed68f 66968
-Data/InGameShopScript/512.2011.006/IBSCategory.txt f7f8dbdf 380
-Data/InGameShopScript/512.2011.006/IBSPackage.txt d6600dec 11296
-Data/InGameShopScript/512.2011.006/IBSProduct.txt 35b3c9d7 17269
+Data/InGameShopScript/512.2011.006/IBSCategory.txt 63d9518b 386
+Data/InGameShopScript/512.2011.006/IBSPackage.txt 721f8232 13402
+Data/InGameShopScript/512.2011.006/IBSProduct.txt c6bb170c 20024
 Data/Local/Mix.bmd f68ed68f 66968
 Data/Local/Eng/BuffEffect_eng.bmd e301e629 24972
 Data/Local/Eng/itemtooltiptext_eng.bmd 8fbab3a6 133124
