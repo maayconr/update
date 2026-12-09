@@ -2,7 +2,7 @@ dmoprotect.dll 3aeb643e 4961104
 license.lic 71c2c953 320
 Main.exe 0561d3f9 7544672
 Main.ico f920f014 156211
-Mu.Info 09ab8e5a 1037724
+Mu.Info f3ae3d32 991232
 Data/Mix.bmd f68ed68f 66968
 Data/InGameShopScript/512.2011.006/IBSCategory.txt 63d9518b 386
 Data/InGameShopScript/512.2011.006/IBSPackage.txt c9fae339 13402
