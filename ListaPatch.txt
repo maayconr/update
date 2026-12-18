@@ -5,8 +5,8 @@ Main.ico f920f014 156211
 Mu.Info 2f5cc962 986560
 Data/Mix.bmd f68ed68f 66968
 Data/InGameShopScript/512.2011.006/IBSCategory.txt 63d9518b 386
-Data/InGameShopScript/512.2011.006/IBSPackage.txt c9fae339 13402
-Data/InGameShopScript/512.2011.006/IBSProduct.txt c6bb170c 20024
+Data/InGameShopScript/512.2011.006/IBSPackage.txt 38fe1777 13750
+Data/InGameShopScript/512.2011.006/IBSProduct.txt f207bde3 20192
 Data/Local/Mix.bmd f68ed68f 66968
 Data/Local/Eng/BuffEffect_eng.bmd e301e629 24972
 Data/Local/Eng/itemtooltiptext_eng.bmd 8fbab3a6 133124
